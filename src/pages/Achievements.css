@@ -1,0 +1,132 @@
+
+.achievements-page {
+  min-height: 85vh;
+  padding: 50px 8%;
+  color: #26334a;
+}
+
+.achievements-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.achievement-heading-icon {
+  font-size: 55px;
+}
+
+.achievements-header h1 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.achievements-header p {
+  color: #777;
+  font-size: 16px;
+}
+
+.achievement-progress {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  padding: 24px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.progress-track {
+  height: 12px;
+  background: #e9e9ef;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.achievement-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-4px);
+}
+
+.achievement-card.unlocked {
+  border: 2px solid #c4b5fd;
+}
+
+.achievement-card.locked {
+  opacity: 0.55;
+  filter: grayscale(1);
+}
+
+.achievement-emoji {
+  font-size: 42px;
+  min-width: 55px;
+  text-align: center;
+}
+
+.achievement-details h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.achievement-details p {
+  color: #777;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.achievement-status {
+  color: #7c3aed;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.all-achievements {
+  text-align: center;
+  margin: 35px auto;
+  font-size: 18px;
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+@media (max-width: 650px) {
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievements-page {
+    padding: 35px 5%;
+  }
+
+  .progress-info {
+    flex-direction: column;
+  }
+}

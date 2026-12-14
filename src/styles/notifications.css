@@ -1,0 +1,75 @@
+
+.achievement-notification {
+  position: fixed;
+  top: 95px;
+  right: 25px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  width: 340px;
+  max-width: calc(100vw - 40px);
+
+  padding: 22px;
+  padding-right: 35px;
+
+  background: white;
+  border: 2px solid #c4b5fd;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+
+  animation: achievementPop 0.4s ease;
+}
+
+.notification-emoji {
+  font-size: 42px;
+}
+
+.achievement-notification strong {
+  color: #8b5cf6;
+  font-size: 13px;
+}
+
+.achievement-notification h3 {
+  margin: 5px 0;
+  font-size: 17px;
+}
+
+.achievement-notification p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.notification-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #777;
+}
+
+@keyframes achievementPop {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .achievement-notification {
+    right: 15px;
+    top: 85px;
+  }
+}
