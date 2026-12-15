@@ -1,0 +1,143 @@
+
+.whack-section {
+  width: 100%;
+  margin: 55px auto;
+}
+
+.whack-card {
+  max-width: 750px;
+  margin: 28px auto 0;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #f3dcec;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(180, 120, 160, 0.1);
+}
+
+.whack-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: #986eaf;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.whack-header span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.whack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.whack-hole {
+  aspect-ratio: 1;
+  border: 3px solid #eedcf5;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f5e8fa, #eadcf5);
+  color: #a66bc5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.whack-hole.paw-visible {
+  background: linear-gradient(145deg, #ffe1f0, #f4c5e1);
+  border-color: #e99bc5;
+  cursor: pointer;
+  animation: pawPop 0.25s ease;
+}
+
+.whack-hole.paw-visible:hover {
+  transform: scale(1.08);
+}
+
+@keyframes pawPop {
+  from {
+    transform: scale(0.5);
+    opacity: 0.4;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.whack-message {
+  margin: 25px 0;
+  text-align: center;
+  color: #986eaf;
+  font-weight: 700;
+}
+
+.whack-result {
+  margin-top: 25px;
+  padding: 22px;
+  border-radius: 18px;
+  background: #fff4fa;
+  text-align: center;
+}
+
+.whack-trophy {
+  font-size: 45px;
+}
+
+.whack-result h3 {
+  margin: 8px 0;
+  color: #a66bc5;
+  font-size: 24px;
+}
+
+.whack-result p {
+  color: #88758f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.whack-start-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin: 25px auto 0;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #e99bc5, #ad83e8);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.whack-start-button:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .whack-card {
+    padding: 20px;
+  }
+
+  .whack-header {
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+
+  .whack-grid {
+    gap: 12px;
+  }
+}

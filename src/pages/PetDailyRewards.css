@@ -1,0 +1,208 @@
+
+.pet-daily-rewards-section {
+  width: 100%;
+  margin: 40px 0;
+}
+
+.daily-reward-main-card {
+  background: linear-gradient(135deg, #fff0f6, #f4edff);
+  border: 1px solid #f0d9ed;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 8px 25px rgba(174, 115, 169, 0.12);
+}
+
+.daily-streak-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.daily-streak-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 20px;
+  background: #ffe0d1;
+  color: #f07842;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.daily-streak-header span {
+  color: #9b7194;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.daily-streak-header h3 {
+  margin: 5px 0 0;
+  color: #914f83;
+  font-size: 27px;
+}
+
+.daily-reward-today {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: white;
+  border-radius: 18px;
+  color: #ad70a0;
+}
+
+.daily-reward-today > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.daily-reward-today > div span {
+  font-size: 13px;
+  color: #967d94;
+}
+
+.daily-reward-today strong {
+  font-size: 23px;
+  color: #a65391;
+}
+
+.daily-claimed-label {
+  background: #e4f8e9;
+  color: #3c9a5b;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.daily-reward-message {
+  margin: 18px 0 28px;
+  color: #987b94;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.daily-calendar-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a65d91;
+  margin-bottom: 18px;
+}
+
+.daily-calendar-heading h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.daily-reward-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.daily-reward-day {
+  position: relative;
+  min-height: 125px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid transparent;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.daily-reward-day:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(174, 115, 169, 0.13);
+}
+
+.daily-day-number {
+  font-size: 12px;
+  color: #9e7a97;
+  font-weight: 700;
+}
+
+.daily-day-icon {
+  font-size: 27px;
+}
+
+.daily-day-coins {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #b47b39;
+  font-weight: 700;
+}
+
+.day-completed {
+  background: #fff1d9;
+  border-color: #f3d28e;
+}
+
+.day-current {
+  border-color: #c27bb2;
+  box-shadow: 0 0 0 3px rgba(194, 123, 178, 0.12);
+}
+
+.daily-day-status {
+  position: absolute;
+  top: 7px;
+  right: 9px;
+  color: #3caa6c;
+  font-weight: 800;
+}
+
+.daily-reward-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 25px;
+  padding: 15px;
+  background: white;
+  border-radius: 15px;
+  color: #a45b91;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .daily-reward-main-card {
+    padding: 20px;
+  }
+
+  .daily-reward-calendar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .daily-reward-day {
+    min-height: 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .daily-reward-calendar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .daily-reward-today {
+    flex-wrap: wrap;
+  }
+
+  .daily-claimed-label {
+    margin-left: 40px;
+  }
+
+  .daily-streak-header h3 {
+    font-size: 23px;
+  }
+}

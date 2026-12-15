@@ -1,0 +1,187 @@
+
+/* ========================================
+   PET MINI-GAMES SECTION
+======================================== */
+
+.pet-minigames-section {
+  width: 100%;
+  margin: 55px auto;
+}
+
+.memory-game-card {
+  max-width: 750px;
+  margin: 28px auto 0;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #f3dcec;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(180, 120, 160, 0.1);
+}
+
+.memory-game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.memory-game-header h3 {
+  color: #453750;
+  font-size: 22px;
+  margin: 0 0 7px;
+}
+
+.memory-game-header p {
+  color: #91859a;
+  font-size: 14px;
+  margin: 0;
+}
+
+.memory-game-coins {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #fff4df;
+  color: #b17b42;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.memory-game-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 25px 0 20px;
+  color: #8c78a0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.memory-game-info span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.memory-game-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.memory-card {
+  aspect-ratio: 1;
+  border: 2px solid #eedcf5;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #f9e9f5, #eee5ff);
+  color: #9368b3;
+  font-size: 38px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.memory-card:not(:disabled):hover {
+  transform: scale(1.06);
+}
+
+.memory-card-open {
+  background: #fff0f7;
+  border-color: #e9a5cb;
+}
+
+.memory-card-matched {
+  background: #e8f8e9;
+  border-color: #a8d9ac;
+  cursor: default;
+}
+
+.memory-game-message {
+  margin: 25px 0;
+  text-align: center;
+  color: #986eaf;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.memory-game-button,
+.memory-game-restart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin: 12px auto;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #e99bc5, #ad83e8);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.memory-game-button:hover,
+.memory-game-restart:hover {
+  transform: scale(1.04);
+}
+
+.memory-game-win {
+  text-align: center;
+  background: #fff4fa;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.memory-game-trophy {
+  font-size: 45px;
+}
+
+.memory-game-win h3 {
+  color: #a66bc5;
+  font-size: 24px;
+  margin: 8px 0;
+}
+
+.memory-game-win p {
+  color: #88758f;
+  font-size: 14px;
+}
+
+.memory-reward-message {
+  font-weight: 700;
+  color: #b17b42 !important;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+  .memory-game-card {
+    padding: 20px;
+  }
+
+  .memory-game-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .memory-game-info {
+    flex-direction: column;
+  }
+
+  .memory-game-grid {
+    gap: 10px;
+  }
+
+  .memory-card {
+    font-size: 30px;
+    border-radius: 15px;
+  }
+}

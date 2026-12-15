@@ -13,6 +13,8 @@ import ComingSoon from "./pages/ComingSoon";
 import WonderWorld from "./pages/WonderWorld";
 import Achievements from "./pages/Achievements";
 import CoinShop from "./pages/CoinShop";
+import PetVerse from "./pages/PetVerse";
+import ColorQuest from "./pages/ColorQuest";
 
 import "./styles/global.css";
 import "./styles/layout.css";
@@ -262,26 +264,14 @@ function App() {
           />
 
           <Route
-            path="/petverse"
-            element={
-              <ComingSoon
-                title="PetVerse"
-                emoji="🐻"
-                description="Your adorable virtual companions are coming."
-              />
-            }
-          />
+  path="/petverse"
+  element={<PetVerse coins={coins} setCoins={setCoins} />}
+/>
 
           <Route
-            path="/colorquest"
-            element={
-              <ComingSoon
-                title="ColorQuest"
-                emoji="🎨"
-                description="Mix colors and discover your creativity."
-              />
-            }
-          />
+  path="/colorquest"
+  element={<ColorQuest />}
+/>
 
           <Route
             path="/pixelstudio"

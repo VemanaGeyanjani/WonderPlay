@@ -974,4 +974,8 @@ body {
   .island-container {
     height: 360px;
   }
+  .nav-links {
+  position: relative;
+  z-index: 10000;
+}
 }

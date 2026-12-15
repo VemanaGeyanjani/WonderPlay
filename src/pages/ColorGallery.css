@@ -1,0 +1,134 @@
+
+.color-gallery-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 45px auto;
+}
+
+.color-gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.color-gallery-heading span {
+  color: #a66bb5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.color-gallery-heading h2 {
+  color: #9b58a5;
+  margin: 8px 0;
+  font-size: 25px;
+}
+
+.color-gallery-heading p {
+  color: #88738d;
+  font-size: 14px;
+}
+
+.gallery-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: #f4eaff;
+  color: #965eaa;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+.gallery-empty {
+  text-align: center;
+  padding: 55px 20px;
+  background: white;
+  border: 2px dashed #e5c9e8;
+  border-radius: 20px;
+}
+
+.gallery-empty span {
+  font-size: 55px;
+}
+
+.gallery-empty h3 {
+  color: #a65d91;
+  margin: 15px 0 8px;
+}
+
+.gallery-empty p {
+  color: #9a819b;
+  font-size: 14px;
+}
+
+.color-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.color-gallery-card {
+  background: white;
+  padding: 12px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(150, 110, 170, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.color-gallery-card:hover {
+  transform: translateY(-5px);
+}
+
+.color-gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 700 / 450;
+  object-fit: contain;
+  background: white;
+  border-radius: 12px;
+}
+
+.color-gallery-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 5px 3px;
+}
+
+.color-gallery-card-info h3 {
+  color: #965eaa;
+  font-size: 15px;
+  margin: 0;
+}
+
+.color-gallery-card-info button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  padding: 9px;
+  background: #fff0f2;
+  color: #d66b83;
+  cursor: pointer;
+}
+
+.color-gallery-card-info button:hover {
+  background: #ffdce3;
+}
+
+@media (max-width: 600px) {
+  .color-gallery-heading {
+    align-items: flex-start;
+  }
+
+  .color-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
